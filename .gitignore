@@ -1,0 +1,9 @@
+agents/venv
+agents/.env
+
+
+frontend/node_modules
+frontend/build  
+
+backend/node_modules
+backend/.env
