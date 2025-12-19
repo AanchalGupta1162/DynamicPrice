@@ -12,5 +12,54 @@
         "sourceHandlePosition": "right"
       }
     }
+  },
+  {
+    "id": "dynamic-pricing",
+    "config": {
+      "src\\pricing\\update-price-api.step.ts": {
+        "x": 0,
+        "y": 0
+      },
+      "src\\pricing\\update-firebase.step.ts": {
+        "x": 1400,
+        "y": 908
+      },
+      "src\\pricing\\seed-database.step.ts": {
+        "x": 0,
+        "y": 223
+      },
+      "src\\pricing\\scheduled-analysis.cron.step.ts": {
+        "x": 0,
+        "y": 446
+      },
+      "src\\pricing\\get-updates-api.step.ts": {
+        "x": 12,
+        "y": 668
+      },
+      "src\\pricing\\get-products-api.step.ts": {
+        "x": 0,
+        "y": 868
+      },
+      "src\\pricing\\get-price-api.step.ts": {
+        "x": 0,
+        "y": 1091
+      },
+      "src\\pricing\\collect-data.step.ts": {
+        "x": 350,
+        "y": 908
+      },
+      "src\\pricing\\analyze-price-api.step.ts": {
+        "x": 1,
+        "y": 1314
+      },
+      "src\\pricing\\analyze-demand.step.ts": {
+        "x": 700,
+        "y": 908
+      },
+      "src\\pricing\\ai-decision.step.ts": {
+        "x": 1050,
+        "y": 908
+      }
+    }
   }
 ]

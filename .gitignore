@@ -4,6 +4,7 @@ agents/.env
 
 frontend/node_modules
 frontend/build  
+frontend/.next
 
 backend/node_modules
 backend/.env
